@@ -1,0 +1,4 @@
+.env
+.vscode
+postgresql-42.7.10.jar
+pySpark_test.ipynb
